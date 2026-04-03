@@ -1,181 +1,114 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>md</title>
+  <title>Зина и её удивительная история</title>
   <style>
-    html {
-      color: #1a1a1a;
-      background-color: #fdfdfd;
-    }
-    body {
-      margin: 0 auto;
-      max-width: 36em;
-      padding-left: 50px;
-      padding-right: 50px;
-      padding-top: 50px;
-      padding-bottom: 50px;
-      hyphens: auto;
-      overflow-wrap: break-word;
-      text-rendering: optimizeLegibility;
-      font-kerning: normal;
-    }
-    @media (max-width: 600px) {
-      body {
-        font-size: 0.9em;
-        padding: 12px;
-      }
-      h1 {
-        font-size: 1.8em;
-      }
-    }
-    @media print {
-      html {
-        background-color: white;
-      }
-      body {
-        background-color: transparent;
-        color: black;
-        font-size: 12pt;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }
-    p {
-      margin: 1em 0;
-    }
-    a {
-      color: #1a1a1a;
-    }
-    a:visited {
-      color: #1a1a1a;
-    }
-    img {
-      max-width: 100%;
-    }
-    h1, h2, h3, h4, h5, h6 {
-      margin-top: 1.4em;
-    }
-    h5, h6 {
-      font-size: 1em;
-      font-style: italic;
-    }
-    h6 {
-      font-weight: normal;
-    }
-    ol, ul {
-      padding-left: 1.7em;
-      margin-top: 1em;
-    }
-    li > ol, li > ul {
-      margin-top: 0;
-    }
-    blockquote {
-      margin: 1em 0 1em 1.7em;
-      padding-left: 1em;
-      border-left: 2px solid #e6e6e6;
-      color: #606060;
-    }
-    code {
-      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
-      font-size: 85%;
-      margin: 0;
-      hyphens: manual;
-    }
-    pre {
-      margin: 1em 0;
-      overflow: auto;
-    }
-    pre code {
-      padding: 0;
-      overflow: visible;
-      overflow-wrap: normal;
-    }
-    .sourceCode {
-     background-color: transparent;
-     overflow: visible;
-    }
-    hr {
-      background-color: #1a1a1a;
-      border: none;
-      height: 1px;
-      margin: 1em 0;
-    }
-    table {
-      margin: 1em 0;
-      border-collapse: collapse;
-      width: 100%;
-      overflow-x: auto;
-      display: block;
-      font-variant-numeric: lining-nums tabular-nums;
-    }
-    table caption {
-      margin-bottom: 0.75em;
-    }
-    tbody {
-      margin-top: 0.5em;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
-    }
-    th {
-      border-top: 1px solid #1a1a1a;
-      padding: 0.25em 0.5em 0.25em 0.5em;
-    }
-    td {
-      padding: 0.125em 0.5em 0.25em 0.5em;
-    }
-    header {
-      margin-bottom: 4em;
-      text-align: center;
-    }
-    #TOC li {
-      list-style: none;
-    }
-    #TOC ul {
-      padding-left: 1.3em;
-    }
-    #TOC > ul {
-      padding-left: 0;
-    }
-    #TOC a:not(:hover) {
-      text-decoration: none;
-    }
-    code{white-space: pre-wrap;}
-    span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
-    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-    /* The extra [class] is a hack that increases specificity enough to
-       override a similar rule in reveal.js */
-    ul.task-list[class]{list-style: none;}
-    ul.task-list li input[type="checkbox"] {
-      font-size: inherit;
-      width: 0.8em;
-      margin: 0 0.8em 0.2em -1.6em;
-      vertical-align: middle;
-    }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    html { color: #1a1a1a; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+    body { margin: 0 auto; max-width: 42em; padding: 50px; background-color: #fdfdfd; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); font-family: Georgia, serif; line-height: 1.8; }
+    p { margin: 1.5em 0; text-align: justify; }
+    h1 { text-align: center; font-size: 2.5em; color: #667eea; margin-bottom: 1.5em; }
+    h2 { border-bottom: 3px solid #667eea; padding-bottom: 0.3em; margin-top: 2em; color: #2d3748; }
+    h3 { color: #764ba2; }
+    blockquote { margin: 1.5em 0; padding: 1em 1.5em; border-left: 4px solid #667eea; background: linear-gradient(90deg, #f0f4ff, #ffffff); border-radius: 0 10px 10px 0; font-style: italic; color: #4a5568; }
+    .illustration { text-align: center; margin: 2em 0; }
+    .illustration svg { max-width: 100%; height: auto; }
+    .highlight { background: rgba(102, 126, 234, 0.2); padding: 0.2em 0.5em; border-radius: 5px; }
+    hr { background: linear-gradient(90deg, transparent, #667eea, transparent); border: none; height: 2px; margin: 2em 0; }
   </style>
 </head>
 <body>
-<h1 id="зина-и-ее-жизнь">Зина и ее жизнь</h1>
-<h2 id="пришла-зима">Пришла зима</h2>
-<p>В этом году зима пришлась холодная. Зина была в восторге, так как она
-<em>обожает холод</em>. Она родилась на севере, за Полярных кругом,
-поэтому в холоде она чувствует себя как рыба в воде.</p>
-<h3 id="магазин">Магазин</h3>
-<p>Вчера Зина ходила в магазин.</p>
-<h3 id="работа">Работа</h3>
-<p>Перед <strong>новым годом</strong> Зина отработала на славу. Ей дали
-премию даже.</p>
-<h2 id="лето">Лето</h2>
-<p>Летом Зина поехала на юг на море. Накупалась там всласть.</p>
+<h1>❄️ Зина и её удивительная история 🌞</h1>
+
+<div class="illustration">
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#667eea"/><stop offset="100%" style="stop-color:#764ba2"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3"/></filter></defs>
+  <rect width="400" height="300" fill="url(#skyGrad)" rx="15"/>
+  <circle cx="200" cy="100" r="50" fill="#FFD700" filter="url(#glow)"/>
+  <text x="200" y="180" font-family="Georgia" font-size="24" fill="white" text-anchor="middle" font-style="italic">Зина</text>
+  <text x="200" y="210" font-family="Georgia" font-size="16" fill="#E0E0E0" text-anchor="middle">героиня нашей истории</text>
+</svg>
+</div>
+
+<h2>❄️ Пришла зима</h2>
+<p>В этом году зима <span class="highlight">пришлась необычайно холодная</span>. Морозные узоры украшали окна с самого утра, а снег искрился под лучами бледного зимнего солнца, словно тысячи маленьких алмазов.</p>
+<p>Зина была в <strong>неописуемом восторге</strong>! Она обожает холод всей душой. Её глаза загорелись особенным светом, когда она вышла на улицу и вдохнула морозный воздух полной грудью.</p>
+
+<div class="illustration">
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="linear-gradient(180deg, #87CEEB, #FFFFFF)" rx="15"/>
+  <circle cx="50" cy="30" r="3" fill="white"/><circle cx="200" cy="20" r="3" fill="white"/><circle cx="350" cy="25" r="3" fill="white"/>
+  <ellipse cx="200" cy="220" rx="180" ry="40" fill="#F0F8FF"/>
+  <circle cx="200" cy="150" r="25" fill="#FFB6C1"/><rect x="175" y="175" width="50" height="60" fill="#4169E1" rx="10"/>
+  <circle cx="200" cy="145" r="3" fill="#2d3748"/><circle cx="210" cy="145" r="3" fill="#2d3748"/>
+  <path d="M 195 155 Q 200 160 205 155" stroke="#DC143C" stroke-width="2" fill="none"/>
+  <text x="200" y="240" font-family="Georgia" font-size="14" fill="#4a5568" text-anchor="middle">Зина радуется зиме!</text>
+</svg>
+</div>
+
+<blockquote>Она родилась на далеком севере, за Полярным кругом, где северное сияние танцует в ночном небе. Поэтому в холоде Зина чувствует себя как рыба в воде.</blockquote>
+
+<h3>🛒 Магазин</h3>
+<p>Вчера Зина отправилась в магазин. За окном кружились снежинки, а она куталась в свой любимый тёплый шарф. В магазине пахло свежей выпечкой и мандаринами — предчувствие праздника витало в воздухе.</p>
+
+<div class="illustration">
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="#FFF5EE" rx="15"/>
+  <rect x="50" y="40" width="300" height="150" fill="#FFF8DC" stroke="#8B4513" stroke-width="3" rx="5"/>
+  <circle cx="100" cy="100" r="15" fill="#FF6B6B"/><circle cx="180" cy="100" r="15" fill="#FFE66D"/><circle cx="260" cy="100" r="15" fill="#F38181"/>
+  <circle cx="200" cy="180" r="20" fill="#FFB6C1"/><rect x="180" y="200" width="40" height="40" fill="#4169E1" rx="8"/>
+  <rect x="230" y="210" width="25" height="30" fill="#FFD700" rx="3"/>
+  <text x="200" y="240" font-family="Georgia" font-size="14" fill="#4a5568" text-anchor="middle">Покупки сделаны!</text>
+</svg>
+</div>
+
+<h3>💼 Работа</h3>
+<p>Перед <strong>Новым годом</strong> Зина отработала на славу! Она трудилась с таким энтузиазмом, что коллеги не могли не заметить её стараний.</p>
+<p>И вот настал долгожданный момент — ей дали <span class="highlight">премию</span>! Зина сияла от счастья, ведь это было заслуженное вознаграждение.</p>
+
+<div class="illustration">
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="#F0F8FF" rx="15"/>
+  <rect x="80" y="150" width="240" height="60" fill="#8B4513" rx="5"/>
+  <rect x="150" y="100" width="100" height="50" fill="#4a5568" rx="5"/><rect x="155" y="105" width="90" height="40" fill="#87CEEB"/>
+  <circle cx="200" cy="80" r="20" fill="#FFB6C1"/><rect x="180" y="100" width="40" height="50" fill="#4169E1" rx="8"/>
+  <rect x="280" y="120" width="60" height="40" fill="#FFD700" rx="5" stroke="#DAA520" stroke-width="2"/>
+  <circle cx="100" cy="50" r="5" fill="#FF6B6B"/><circle cx="300" cy="40" r="5" fill="#4ECDC4"/>
+  <text x="200" y="240" font-family="Georgia" font-size="14" fill="#4a5568" text-anchor="middle">Премия получена!</text>
+</svg>
+</div>
+
+<h2>🌞 Лето</h2>
+<p>Когда пришло лето, Зина решила сменить обстановку. Она собрала чемоданы и отправилась на юг, к ласковому морю. Солнце здесь было совсем другим — тёплым, щедрым, золотым.</p>
+
+<div class="illustration">
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="#FFE4B5" rx="15"/>
+  <rect x="0" y="0" width="400" height="150" fill="#87CEEB" rx="15"/>
+  <circle cx="320" cy="50" r="30" fill="#FFD700"/>
+  <rect x="0" y="150" width="400" height="100" fill="#20B2AA"/>
+  <ellipse cx="200" cy="240" rx="150" ry="20" fill="#F4D03F"/>
+  <circle cx="200" cy="170" r="15" fill="#FFB6C1"/><ellipse cx="200" cy="185" rx="25" ry="10" fill="#FF6B6B"/>
+  <rect x="350" y="100" width="10" height="100" fill="#8B4513"/><ellipse cx="355" cy="90" rx="30" ry="20" fill="#228B22"/>
+  <text x="200" y="240" font-family="Georgia" font-size="14" fill="#4a5568" text-anchor="middle">Летний отдых у моря!</text>
+</svg>
+</div>
+
+<p>На берегу моря Зина почувствовала себя по-настоящему счастливой. Она <strong>накупалась всласть</strong>, плавая в тёплых лазурных водах с раннего утра до самого заката.</p>
+
+<blockquote>«Как же хорошо, — думала Зина, лёжа на пляже, — что в жизни есть и холодная зима, и жаркое лето. Каждое время года прекрасно по-своему!»</blockquote>
+
+<hr/>
+
+<div class="illustration">
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="finalGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#667eea"/><stop offset="50%" style="stop-color:#764ba2"/><stop offset="100%" style="stop-color:#667eea"/></linearGradient></defs>
+  <rect width="400" height="200" fill="url(#finalGrad)" rx="15"/>
+  <text x="200" y="80" font-family="Georgia" font-size="28" fill="white" text-anchor="middle" font-weight="bold">Конец истории</text>
+  <text x="200" y="120" font-family="Georgia" font-size="18" fill="#E0E0E0" text-anchor="middle">Но жизнь Зины продолжается...</text>
+  <text x="200" y="160" font-family="Georgia" font-size="16" fill="#FFD700" text-anchor="middle">✨ Следите за новыми приключениями! ✨</text>
+</svg>
+</div>
+
 </body>
 </html>
